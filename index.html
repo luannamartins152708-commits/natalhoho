@@ -94,7 +94,7 @@
 	<link rel="alternate" type="application/rss+xml" title="Feltro Online � Feed" href="https://feltroonline.com/feed/">
 	<link rel="alternate" type="application/rss+xml" title="Feltro Online � Feed de comentários"
 		href="https://feltroonline.com/comments/feed/">
-	<script id="wpp-js" src="js/wpp.min.js" data-sampling="0" data-sampling-rate="100"
+	<script defer id="wpp-js" src="js/wpp.min.js" data-sampling="0" data-sampling-rate="100"
 		data-api-url="https://feltroonline.com/wp-json/wordpress-popular-posts" data-post-id="8484"
 		data-token="71fe9a5fb0" data-lang="0" data-debug="0"></script>
 	<style id="popularfx-global-styles" type="text/css">
@@ -486,11 +486,14 @@
 	</style>
 	<link rel="stylesheet" id="admin-bar-css" href="css/admin-bar.min.css" media="all">
 	<link rel="stylesheet" id="popularfx-style-css" href="css/style.css" media="all">
-	<link rel="stylesheet" id="popularfx-sidebar-css" href="css/sidebar.css" media="all">
-	<link rel="stylesheet" id="elementor-icons-css" href="css/elementor-icons.min.css" media="all">
+	<link rel="stylesheet" id="popularfx-sidebar-css" href="css/sidebar.css" media="print" onload="this.onload=null;this.media='all'">
+	<noscript><link rel="stylesheet" href="css/sidebar.css" media="all"></noscript>
+	<link rel="stylesheet" id="elementor-icons-css" href="css/elementor-icons.min.css" media="print" onload="this.onload=null;this.media='all'">
+	<noscript><link rel="stylesheet" href="css/elementor-icons.min.css" media="all"></noscript>
 	<link rel="stylesheet" id="elementor-frontend-css" href="css/custom-frontend.min.css" media="all">
 	<link rel="stylesheet" id="elementor-post-39-css" href="css/post-39.css" media="all">
-	<link rel="stylesheet" id="elementor-pro-css" href="css/custom-pro-frontend.min.css" media="all">
+	<link rel="stylesheet" id="elementor-pro-css" href="css/custom-pro-frontend.min.css" media="print" onload="this.onload=null;this.media='all'">
+	<noscript><link rel="stylesheet" href="css/custom-pro-frontend.min.css" media="all"></noscript>
 	<style id="widget-heading-css" media="all">
 /*! elementor - v3.30.0 - 22-07-2025 */
 .elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-widget-heading .elementor-heading-title.elementor-size-xl{font-size:39px}.elementor-widget-heading .elementor-heading-title.elementor-size-xxl{font-size:59px}
@@ -517,17 +520,10 @@ body.elementor-page .elementor-widget-menu-anchor{margin-bottom:0}
 	<link rel="stylesheet" id="elementor-gf-local-luckiestguy-css" href="css/luckiestguy.css" media="all">
 	<link rel="stylesheet" id="elementor-gf-local-inter-css" href="css/inter.css" media="all">
 	<link rel="stylesheet" id="elementor-gf-local-roboto-css" href="css/roboto.css" media="all">
-	<link rel="stylesheet" id="elementor-icons-shared-0-css" href="css/fontawesome.min.css" media="all">
-	<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="css/solid.min.css" media="all">
-	<script src="js/jquery.min.js" id="jquery-core-js"></script>
-	<script src="js/jquery-migrate.min.js" id="jquery-migrate-js"></script>
-	<script src="js/jquery.bind-first-0.2.3.min.js" id="jquery-bind-first-js"></script>
-	<script src="js/js.cookie-2.1.3.min.js" id="js-cookie-pys-js"></script>
-	<script src="js/tld.min.js" id="js-tld-js"></script>
-	<script id="pys-js-extra">
-		var pysOptions = { "staticEvents": { "facebook": { "init_event": [{ "delay": 0, "type": "static", "ajaxFire": false, "name": "PageView", "pixelIds": ["9609442015764172"], "eventID": "62ab4917-b438-4f30-9e9c-c8a92b4fd430", "params": { "page_title": "Natalino v2", "post_type": "page", "post_id": 8484, "plugin": "PixelYourSite", "user_role": "guest", "event_url": "feltroonline.com\/natalino-v2-2\/" }, "e_id": "init_event", "ids": [], "hasTimeWindow": false, "timeWindow": 0, "woo_order": "", "edd_order": "" }] } }, "dynamicEvents": [], "triggerEvents": [], "triggerEventTypes": [], "facebook": { "pixelIds": ["9609442015764172"], "advancedMatching": { "external_id": "dddbbaebeadadcefcaeebeaedcaa" }, "advancedMatchingEnabled": true, "removeMetadata": false, "wooVariableAsSimple": false, "serverApiEnabled": true, "wooCRSendFromServer": false, "send_external_id": null, "enabled_medical": false, "do_not_track_medical_param": ["event_url", "post_title", "page_title", "landing_page", "content_name", "categories", "category_name", "tags"], "meta_ldu": false }, "debug": "", "siteUrl": "https:\/\/feltroonline.com", "ajaxUrl": "https:\/\/feltroonline.com\/wp-admin\/admin-ajax.php", "ajax_event": "044ad708e0", "enable_remove_download_url_param": "1", "cookie_duration": "7", "last_visit_duration": "60", "enable_success_send_form": "", "ajaxForServerEvent": "1", "ajaxForServerStaticEvent": "1", "send_external_id": "1", "external_id_expire": "180", "track_cookie_for_subdomains": "1", "google_consent_mode": "1", "gdpr": { "ajax_enabled": false, "all_disabled_by_api": false, "facebook_disabled_by_api": false, "analytics_disabled_by_api": false, "google_ads_disabled_by_api": false, "pinterest_disabled_by_api": false, "bing_disabled_by_api": false, "externalID_disabled_by_api": false, "facebook_prior_consent_enabled": true, "analytics_prior_consent_enabled": true, "google_ads_prior_consent_enabled": null, "pinterest_prior_consent_enabled": true, "bing_prior_consent_enabled": true, "cookiebot_integration_enabled": false, "cookiebot_facebook_consent_category": "marketing", "cookiebot_analytics_consent_category": "statistics", "cookiebot_tiktok_consent_category": "marketing", "cookiebot_google_ads_consent_category": "marketing", "cookiebot_pinterest_consent_category": "marketing", "cookiebot_bing_consent_category": "marketing", "consent_magic_integration_enabled": false, "real_cookie_banner_integration_enabled": false, "cookie_notice_integration_enabled": false, "cookie_law_info_integration_enabled": false, "analytics_storage": { "enabled": true, "value": "granted", "filter": false }, "ad_storage": { "enabled": true, "value": "granted", "filter": false }, "ad_user_data": { "enabled": true, "value": "granted", "filter": false }, "ad_personalization": { "enabled": true, "value": "granted", "filter": false } }, "cookie": { "disabled_all_cookie": false, "disabled_start_session_cookie": false, "disabled_advanced_form_data_cookie": false, "disabled_landing_page_cookie": false, "disabled_first_visit_cookie": false, "disabled_trafficsource_cookie": false, "disabled_utmTerms_cookie": false, "disabled_utmId_cookie": false }, "tracking_analytics": { "TrafficSource": "direct", "TrafficLanding": "undefined", "TrafficUtms": { "utm_source": "FB", "utm_medium": "criativo 3%7C120232204723810104", "utm_campaign": "Feltro Natal 14%2F08 %E2%80%94 C%C3%B3pia %E2%80%94 C%C3%B3pia%7C120232204723760104", "utm_term": "Instagram_Reels", "utm_content": "c1%7C120232204723800104" }, "TrafficUtmsId": [] }, "GATags": { "ga_datalayer_type": "default", "ga_datalayer_name": "dataLayerPYS" }, "woo": { "enabled": false }, "edd": { "enabled": false }, "cache_bypass": "1760381701" };
-	</script>
-	<script src="js/public.js" id="pys-js"></script>
+	<link rel="stylesheet" id="elementor-icons-shared-0-css" href="css/fontawesome.min.css" media="print" onload="this.onload=null;this.media='all'">
+	<noscript><link rel="stylesheet" href="css/fontawesome.min.css" media="all"></noscript>
+	<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="css/solid.min.css" media="print" onload="this.onload=null;this.media='all'">
+	<noscript><link rel="stylesheet" href="css/solid.min.css" media="all"></noscript>
 
 	<!-- Google tag (gtag.js) snippet added by Site Kit -->
 	<!-- Google Analytics snippet added by Site Kit -->
@@ -875,6 +871,16 @@ body.elementor-page .elementor-widget-menu-anchor{margin-bottom:0}
 				</div>
 			</div>
 		</div>
+	<script src="js/jquery.min.js" id="jquery-core-js"></script>
+	<script src="js/jquery-migrate.min.js" id="jquery-migrate-js"></script>
+	<script src="js/jquery.bind-first-0.2.3.min.js" id="jquery-bind-first-js"></script>
+	<script src="js/js.cookie-2.1.3.min.js" id="js-cookie-pys-js"></script>
+	<script src="js/tld.min.js" id="js-tld-js"></script>
+	<script id="pys-js-extra">
+		var pysOptions = { "staticEvents": { "facebook": { "init_event": [{ "delay": 0, "type": "static", "ajaxFire": false, "name": "PageView", "pixelIds": ["9609442015764172"], "eventID": "62ab4917-b438-4f30-9e9c-c8a92b4fd430", "params": { "page_title": "Natalino v2", "post_type": "page", "post_id": 8484, "plugin": "PixelYourSite", "user_role": "guest", "event_url": "feltroonline.com\/natalino-v2-2\/" }, "e_id": "init_event", "ids": [], "hasTimeWindow": false, "timeWindow": 0, "woo_order": "", "edd_order": "" }] } }, "dynamicEvents": [], "triggerEvents": [], "triggerEventTypes": [], "facebook": { "pixelIds": ["9609442015764172"], "advancedMatching": { "external_id": "dddbbaebeadadcefcaeebeaedcaa" }, "advancedMatchingEnabled": true, "removeMetadata": false, "wooVariableAsSimple": false, "serverApiEnabled": true, "wooCRSendFromServer": false, "send_external_id": null, "enabled_medical": false, "do_not_track_medical_param": ["event_url", "post_title", "page_title", "landing_page", "content_name", "categories", "category_name", "tags"], "meta_ldu": false }, "debug": "", "siteUrl": "https:\/\/feltroonline.com", "ajaxUrl": "https:\/\/feltroonline.com\/wp-admin\/admin-ajax.php", "ajax_event": "044ad708e0", "enable_remove_download_url_param": "1", "cookie_duration": "7", "last_visit_duration": "60", "enable_success_send_form": "", "ajaxForServerEvent": "1", "ajaxForServerStaticEvent": "1", "send_external_id": "1", "external_id_expire": "180", "track_cookie_for_subdomains": "1", "google_consent_mode": "1", "gdpr": { "ajax_enabled": false, "all_disabled_by_api": false, "facebook_disabled_by_api": false, "analytics_disabled_by_api": false, "google_ads_disabled_by_api": false, "pinterest_disabled_by_api": false, "bing_disabled_by_api": false, "externalID_disabled_by_api": false, "facebook_prior_consent_enabled": true, "analytics_prior_consent_enabled": true, "google_ads_prior_consent_enabled": null, "pinterest_prior_consent_enabled": true, "bing_prior_consent_enabled": true, "cookiebot_integration_enabled": false, "cookiebot_facebook_consent_category": "marketing", "cookiebot_analytics_consent_category": "statistics", "cookiebot_tiktok_consent_category": "marketing", "cookiebot_google_ads_consent_category": "marketing", "cookiebot_pinterest_consent_category": "marketing", "cookiebot_bing_consent_category": "marketing", "consent_magic_integration_enabled": false, "real_cookie_banner_integration_enabled": false, "cookie_notice_integration_enabled": false, "cookie_law_info_integration_enabled": false, "analytics_storage": { "enabled": true, "value": "granted", "filter": false }, "ad_storage": { "enabled": true, "value": "granted", "filter": false }, "ad_user_data": { "enabled": true, "value": "granted", "filter": false }, "ad_personalization": { "enabled": true, "value": "granted", "filter": false } }, "cookie": { "disabled_all_cookie": false, "disabled_start_session_cookie": false, "disabled_advanced_form_data_cookie": false, "disabled_landing_page_cookie": false, "disabled_first_visit_cookie": false, "disabled_trafficsource_cookie": false, "disabled_utmTerms_cookie": false, "disabled_utmId_cookie": false }, "tracking_analytics": { "TrafficSource": "direct", "TrafficLanding": "undefined", "TrafficUtms": { "utm_source": "FB", "utm_medium": "criativo 3%7C120232204723810104", "utm_campaign": "Feltro Natal 14%2F08 %E2%80%94 C%C3%B3pia %E2%80%94 C%C3%B3pia%7C120232204723760104", "utm_term": "Instagram_Reels", "utm_content": "c1%7C120232204723800104" }, "TrafficUtmsId": [] }, "GATags": { "ga_datalayer_type": "default", "ga_datalayer_name": "dataLayerPYS" }, "woo": { "enabled": false }, "edd": { "enabled": false }, "cache_bypass": "1760381701" };
+	</script>
+	<script src="js/public.js" id="pys-js"></script>
+
 		<section
 			class="elementor-section elementor-top-section elementor-element elementor-element-e03c258 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
 			data-id="e03c258" data-element_type="section" data-settings="{" background_background":"classic"}"="">
